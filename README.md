@@ -16,8 +16,8 @@ This demo focuses on the core idea behind agentic AI:
 - Easy to run locally
 
 ## Setup
-1. Generate your API key here
-    [API](https://platform.openai.com/home)
+1. Generate your API key
+   [here](https://platform.openai.com/home)
 2. Create and activate a virtual environment
 3. Install the required packages:
    ```bash
