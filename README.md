@@ -16,16 +16,18 @@ This demo focuses on the core idea behind agentic AI:
 - Easy to run locally
 
 ## Setup
-1. Create and activate a virtual environment
-2. Install the required packages:
+1. Generate your API key here
+    [API](https://platform.openai.com/home)
+2. Create and activate a virtual environment
+3. Install the required packages:
    ```bash
    pip install -r requirements.txt
    ```
-3. Create a `.env` file and add your OpenAI API key:
+4. Create a `.env` file and add your OpenAI API key:
    ```env
    OPENAI_API_KEY=your_openai_api_key_here
    ```
-4. Start the app:
+5. Start the app:
    ```bash
    streamlit run app.py
    ```
